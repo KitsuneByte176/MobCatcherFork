@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[0,)"
+license="Unlicense"
+[[mods]]
+modId="mobcatcherfork"
+version="1.0.7"
+displayName="Mob Catcher (Fork)"
+logoFile="icon.png"
+authors="Dhruvil (original mod by Tfarcenim)"
+description="Catch and move mobs with nets. Fork of Mob Catcher by Tfarcenim."
+[[dependencies.mobcatcherfork]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.4,26.5)"
+ordering="NONE"
+side="BOTH"

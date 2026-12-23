@@ -1,0 +1,18 @@
+{
+ "item.mobcatcherfork.net": "Catching Net",
+ "item.mobcatcherfork.net_launcher": "Net Launcher",
+ "itemGroup.mobcatcherfork": "Mob Catcher (Fork)",
+ "entity.mobcatcherfork.net": "Net",
+ "mobcatcherfork.capturing": "Capturing",
+ "mobcatcherfork.releasing": "Releasing",
+ "mobcatcherfork.name": "Name: %s",
+ "mobcatcherfork.health": "Health: %s/%s",
+ "mobcatcherfork.baby": "Baby",
+ "mobcatcherfork.adult": "Adult",
+ "mobcatcherfork.owner": "Owner: %s",
+ "mobcatcherfork.job": "Job: %s (level %s)",
+ "mobcatcherfork.no.blocked": "You can't catch that",
+ "mobcatcherfork.no.tamed": "That pet belongs to someone else",
+ "mobcatcherfork.no.named": "Only operators can catch named mobs",
+ "mobcatcherfork.no.villager": "Only operators can catch villagers"
+}

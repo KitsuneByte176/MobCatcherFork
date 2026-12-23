@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": "minecraft:ender_pearl",
+  "e": "minecraft:bow",
+  "i": "minecraft:iron_ingot"
+ },
+ "pattern": [
+  "iii",
+  " eb",
+  "iii"
+ ],
+ "result": {
+  "id": "mobcatcherfork:net_launcher"
+ }
+}

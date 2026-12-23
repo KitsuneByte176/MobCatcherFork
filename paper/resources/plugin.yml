@@ -1,0 +1,13 @@
+name: MobCatcherFork
+version: 1.0.0
+main: mcf.paper.Plugin
+api-version: '26.1'
+description: Catch and move mobs with nets. Fork of Mob Catcher by Tfarcenim.
+commands:
+  mobcatcher:
+    description: Show who caught what
+    usage: /mobcatcher log [lines]
+    permission: mobcatcher.admin
+permissions:
+  mobcatcher.admin:
+    default: op

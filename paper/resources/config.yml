@@ -1,0 +1,30 @@
+# Only the owner can catch a tamed pet
+protect-tamed: true
+# Only admins can catch named mobs (owners can still catch their own pet)
+protect-named: true
+# true = only admins can catch villagers and wandering traders
+protect-villagers: false
+dispensers: true
+effects: true
+log: true
+cooldown-ticks: 10
+# Mobs nobody can catch, for example [WARDEN, ALLAY]
+blocked-mobs: []
+# Item pictures. The plugin can send its own bundled resource pack to players when they join.
+# Turn this on, then set EITHER resource-pack-url OR builtin-host-address below.
+send-resource-pack: false
+# BEST OPTION (no open port, updates itself): host the pack as a GitHub release.
+# Put your repository here as owner/name, for example Dhruvil/MobCatcherFork-Resources.
+# The latest release must contain a file named like github-asset below.
+github-repo: ""
+github-asset: MobCatcherFork-resourcepack.zip
+github-check-hours: 6
+# OR a direct download link of MobCatcherFork-resourcepack.zip (for example a GitHub release link). Leave empty to use the built-in host.
+resource-pack-url: ""
+# Built-in host: your server's public IP address or domain, and a free port that is open (port forwarded) for players.
+builtin-host-address: ""
+builtin-host-port: 8163
+# Kick players who decline the pack
+require-resource-pack: false
+# Only if players already get the pack some other way (another plugin or server.properties)
+use-resource-pack: false

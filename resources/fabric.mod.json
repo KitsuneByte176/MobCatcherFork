@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "id": "mobcatcherfork",
+ "version": "1.0.5+26.4",
+ "name": "Mob Catcher (Fork)",
+ "description": "Catch and move mobs with nets. Fork of Mob Catcher by Tfarcenim.",
+ "authors": [
+  "Dhruvil"
+ ],
+ "contributors": [
+  "Tfarcenim (original mod)"
+ ],
+ "license": "Unlicense",
+ "icon": "icon.png",
+ "environment": "*",
+ "accessWidener": "mobcatcherfork.accesswidener",
+ "entrypoints": {
+  "main": [
+   "mcf.FabricEntry"
+  ],
+  "client": [
+   "mcf.Client"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.19.2",
+  "fabric-api": "*",
+  "minecraft": ">=26.4 <26.5",
+  "java": ">=25"
+ }
+}

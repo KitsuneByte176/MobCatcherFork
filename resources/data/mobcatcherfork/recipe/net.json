@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "e": "minecraft:ender_pearl",
+  "w": "minecraft:iron_ingot"
+ },
+ "pattern": [
+  " w ",
+  "wew",
+  " w "
+ ],
+ "result": {
+  "id": "mobcatcherfork:net"
+ }
+}
