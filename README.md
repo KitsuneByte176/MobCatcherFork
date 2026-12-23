@@ -38,4 +38,9 @@ Mods: `config/mobcatcherfork.properties`. Plugin: `plugins/MobCatcherFork/config
 See `BUILDING.md` for how the jars are built.
 
 ## Credits
-Original mod and textures by Tfarcenim (Unlicense). Fork by Dhruvil. This project is also released under the Unlicense, see `LICENSE`.
+Original mod and textures by Tfarcenim 
+
+## License
+Copyright (C) 2026 KitsuneByte
+
+Licensed under AGPL-3.0-or-later. See the [LICENSE](LICENSE) file.
